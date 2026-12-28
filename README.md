@@ -27,9 +27,9 @@ A full-stack marketplace prototype designed to connect businesses with content c
 
 **Technology:** React · TypeScript · Tailwind CSS · TanStack Start · Cloudflare Workers/D1
 
-**Status:** Authorized source handoff from its original author Abhay Kumar for continued development; independent setup and testing are next.
+**Status:** Authorized source handoff from the original owner for continued development; independent setup and testing are next.
 
-[Project workspace (private)](https://github.com/yash-0x1/Brandora) · [Original live demo](https://brandora-collaborators.higgsfield.app/)
+[Public code showcase](https://github.com/yash-0x1/Brandora-Showcase) · [Original live demo](https://brandora-collaborators.higgsfield.app/)
 
 ---
 
