@@ -14,7 +14,7 @@ Learning by building, documenting, and exploring real software workflows.
 
 ## 🚀 Projects
 
-### Brandora — Creator campaign marketplace
+### Brandora — Creator campaign marketplace (authorized review copy)
 
 A full-stack marketplace prototype designed to connect businesses with content creators and manage campaign workflows.
 
@@ -26,8 +26,6 @@ A full-stack marketplace prototype designed to connect businesses with content c
 | Admin dashboard | Review and manage the marketplace from an owner console |
 
 **Technology:** React · TypeScript · Tailwind CSS · TanStack Start · Cloudflare Workers/D1
-
-**Status:** Authorized source handoff from the original owner for continued development; independent setup and testing are next.
 
 [Public code showcase](https://github.com/yash-0x1/Brandora-Showcase) · [Original live demo](https://brandora-collaborators.higgsfield.app/)
 
