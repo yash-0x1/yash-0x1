@@ -29,7 +29,7 @@ A full-stack marketplace prototype designed to connect businesses with content c
 
 **Status:** Authorized source handoff from its original author Abhay Kumar for continued development; independent setup and testing are next.
 
-[Project workspace (private)](https://github.com/yash-0x1/Brandora)
+[Project workspace (private)](https://github.com/yash-0x1/Brandora) · [Original live demo](https://brandora-collaborators.higgsfield.app/)
 
 ---
 
