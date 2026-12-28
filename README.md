@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I’m Yash 👋
 
-<!--
-**yash-0x1/yash-0x1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack development learner | Python & web fundamentals**
 
-Here are some ideas to get you started:
+I use this GitHub to organize coursework, practice problem-solving, and explore software projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+- Building a strong foundation in web development
+- Practicing Python and problem-solving
+- Learning Git, documentation, testing, and open-source workflows
+
+## Repositories
+
+| Repository | Focus |
+| --- | --- |
+| [Full_Stack_Development](https://github.com/yash-0x1/Full_Stack_Development) | Web development practice |
+| [FullStack_Development](https://github.com/yash-0x1/FullStack_Development) | Coursework reference (fork) |
+| [RewardBook](https://github.com/yash-0x1/RewardBook-Open-Source-Evaluation) | Python rules-engine evaluation (fork) |
+
+## Learning stack
+
+`HTML` · `CSS` · `JavaScript` · `Python` · `Git` · `GitHub`
+
+---
+
+Thanks for visiting!
